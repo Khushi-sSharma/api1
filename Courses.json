@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Introduction to Programming",
+    "code": "CS101",
+    "credits": 4,
+    "instructor": "Amit Sharma"
+  },
+  {
+    "id": 2,
+    "name": "Data Structures and Algorithms",
+    "code": "CS201",
+    "credits": 3,
+    "instructor": "Neha Verma"
+  },
+  {
+    "id": 3,
+    "name": "Database Management Systems",
+    "code": "CS301",
+    "credits": 3,
+    "instructor": "Rajesh Kumar"
+  },
+  {
+    "id": 4,
+    "name": "Operating Systems",
+    "code": "CS401",
+    "credits": 4,
+    "instructor": "Priya Singh"
+  },
+  {
+    "id": 5,
+    "name": "Computer Networks",
+    "code": "CS402",
+    "credits": 3,
+    "instructor": "Sandeep Yadav"
+  },
+  {
+    "id": 6,
+    "name": "Software Engineering",
+    "code": "CS403",
+    "credits": 3,
+    "instructor": "Anita Mehta"
+  },
+  {
+    "id": 7,
+    "name": "Artificial Intelligence",
+    "code": "CS404",
+    "credits": 4,
+    "instructor": "Rohit Malhotra"
+  },
+  {
+    "id": 8,
+    "name": "Machine Learning",
+    "code": "CS405",
+    "credits": 4,
+    "instructor": "Kavita Joshi"
+  },
+  {
+    "id": 9,
+    "name": "Web Development",
+    "code": "CS406",
+    "credits": 3,
+    "instructor": "Deepak Bansal"
+  },
+  {
+    "id": 10,
+    "name": "Cloud Computing",
+    "code": "CS407",
+    "credits": 3,
+    "instructor": "Meera Kapoor"
+  }
+]

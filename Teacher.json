@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "subject": "Mathematics",
+    "experience": 8,
+    "email": "amit.sharma@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Neha Verma",
+    "subject": "Physics",
+    "experience": 5,
+    "email": "neha.verma@example.com"
+  },
+  {
+    "id": 3,
+    "name": "Rajesh Kumar",
+    "subject": "Chemistry",
+    "experience": 10,
+    "email": "rajesh.kumar@example.com"
+  },
+  {
+    "id": 4,
+    "name": "Priya Singh",
+    "subject": "English",
+    "experience": 6,
+    "email": "priya.singh@example.com"
+  },
+  {
+    "id": 5,
+    "name": "Sandeep Yadav",
+    "subject": "Computer Science",
+    "experience": 7,
+    "email": "sandeep.yadav@example.com"
+  },
+  {
+    "id": 6,
+    "name": "Anita Mehta",
+    "subject": "Biology",
+    "experience": 9,
+    "email": "anita.mehta@example.com"
+  },
+  {
+    "id": 7,
+    "name": "Rohit Malhotra",
+    "subject": "History",
+    "experience": 4,
+    "email": "rohit.malhotra@example.com"
+  },
+  {
+    "id": 8,
+    "name": "Kavita Joshi",
+    "subject": "Geography",
+    "experience": 11,
+    "email": "kavita.joshi@example.com"
+  },
+  {
+    "id": 9,
+    "name": "Deepak Bansal",
+    "subject": "Economics",
+    "experience": 12,
+    "email": "deepak.bansal@example.com"
+  },
+  {
+    "id": 10,
+    "name": "Meera Kapoor",
+    "subject": "Political Science",
+    "experience": 5,
+    "email": "meera.kapoor@example.com"
+  }
+]

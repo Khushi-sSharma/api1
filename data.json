@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Khushi",
+    "age": 21,
+    "city": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Aman",
+    "age": 23,
+    "city": "Mumbai"
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "age": 22,
+    "city": "Bangalore"
+  },
+  {
+    "id": 4,
+    "name": "Rohan",
+    "age": 24,
+    "city": "Hyderabad"
+  },
+  {
+    "id": 5,
+    "name": "Sneha",
+    "age": 20,
+    "city": "Pune"
+  },
+  {
+    "id": 6,
+    "name": "Arjun",
+    "age": 25,
+    "city": "Chennai"
+  },
+  {
+    "id": 7,
+    "name": "Meera",
+    "age": 22,
+    "city": "Jaipur"
+  },
+  {
+    "id": 8,
+    "name": "Karan",
+    "age": 26,
+    "city": "Kolkata"
+  },
+  {
+    "id": 9,
+    "name": "Nisha",
+    "age": 23,
+    "city": "Lucknow"
+  },
+  {
+    "id": 10,
+    "name": "Raj",
+    "age": 27,
+    "city": "Ahmedabad"
+  },
+  {
+    "id": 11,
+    "name": "Simran",
+    "age": 21,
+    "city": "Chandigarh"
+  },
+  {
+    "id": 12,
+    "name": "Varun",
+    "age": 24,
+    "city": "Indore"
+  },
+  {
+    "id": 13,
+    "name": "Ananya",
+    "age": 22,
+    "city": "Bhopal"
+  },
+  {
+    "id": 14,
+    "name": "Vikram",
+    "age": 28,
+    "city": "Nagpur"
+  },
+  {
+    "id": 15,
+    "name": "Pooja",
+    "age": 23,
+    "city": "Surat"
+  }
+]
